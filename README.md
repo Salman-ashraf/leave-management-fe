@@ -1,54 +1,135 @@
-# React + TypeScript + Vite
+# 🚀 Vite + React Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fast and modern web application built with **[Vite](https://vitejs.dev/)** and **[React](https://react.dev/)**.  
+Vite provides lightning-fast hot module replacement (HMR) and optimized builds, while React enables building powerful UI components.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📂 Project Structure
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```
+├── public/              # Static assets (served as root)
+├── src/                 # Application source code
+│   ├── assets/          # Images, fonts, and other assets
+│   ├── components/      # Reusable UI components
+│   ├── pages/           # Application pages
+│   ├── App.jsx          # Main application component
+│   ├── main.jsx         # Application entry point
+│   └── index.css        # Global styles
+├── .gitignore           # Files to ignore in git
+├── index.html           # HTML template
+├── package.json         # Dependencies & scripts
+├── vite.config.js       # Vite configuration
+└── README.md            # Project documentation
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🛠️ Getting Started
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
+### 1️⃣ Prerequisites
+Make sure you have the following installed:
+
+- [Node.js](https://nodejs.org/) **v16+** (recommended: latest LTS)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+
+Check versions:
+```bash
+node -v
+npm -v
 ```
+
+---
+
+### 2️⃣ Installation
+
+Clone the repository:
+```bash
+git clone https://github.com/your-username/leave-management-fe.git
+cd leave-management-fe
+```
+
+Install dependencies:
+```bash
+npm install
+# or
+yarn install
+```
+
+---
+
+### 3️⃣ Development
+
+Run the development server:
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+Open in browser:
+```
+http://localhost:5173
+```
+
+---
+
+### 4️⃣ Build for Production
+
+Create an optimized production build:
+```bash
+npm run build
+# or
+yarn build
+```
+
+Preview the production build locally:
+```bash
+npm run preview
+# or
+yarn preview
+```
+
+---
+
+## 📦 Scripts
+
+| Command           | Description |
+|-------------------|-------------|
+| `npm run dev`     | Start development server |
+| `npm run build`   | Build project for production |
+| `npm run preview` | Preview production build |
+| `npm run lint`    | Run linter (if configured) |
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env` file in the root directory:
+```bash
+VITE_API_URL=https://api.example.com
+VITE_APP_NAME=MyViteApp
+```
+
+You can access them in code via:
+```js
+console.log(import.meta.env.VITE_API_URL);
+```
+
+---
+
+## 📚 Learn More
+
+- [Vite Documentation](https://vitejs.dev/guide/)
+- [React Documentation](https://react.dev/)
+- [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+---
+
+## 📜 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+💡 *Built with love using Vite + React*
