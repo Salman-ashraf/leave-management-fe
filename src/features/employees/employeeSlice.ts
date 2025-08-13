@@ -17,7 +17,7 @@ const employeeSlice = createSlice({
   initialState: {
     list: [],
     loading: false,
-    error: null,
+    error: null as string | null,
   },
   reducers: {},
   extraReducers: (builder) => {
@@ -34,6 +34,7 @@ const employeeSlice = createSlice({
         state.error = action.error.message ?? 'Something went wrong';
       })
       .addCase(removeEmployee.fulfilled, (state, action) => {
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
         state.list = state.list.filter((emp: any) => emp._id !== action.payload);
       });
   },

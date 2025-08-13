@@ -68,10 +68,10 @@ const authSlice = createSlice({
   },
   extraReducers: (builder) => {
     builder
-      .addCase(changePasswordThunk.fulfilled, (state, action) => {
+      .addCase(changePasswordThunk.fulfilled, () => {
         // success toast can be triggered in component instead
       })
-      .addCase(changePasswordThunk.rejected, (state, action) => {
+      .addCase(changePasswordThunk.rejected, () => {
         // error toast can be triggered in component instead
       });
   }
